@@ -116,15 +116,6 @@ header {
   background: var(--ground);
 }
 
-/* Translucent only where the blur is real, so text can never show through. */
-@supports ((backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px))) {
-  header {
-    background: color-mix(in srgb, var(--ground) 82%, transparent);
-    -webkit-backdrop-filter: blur(14px) saturate(140%);
-    backdrop-filter: blur(14px) saturate(140%);
-  }
-}
-
 .bar {
   display: flex;
   align-items: center;
